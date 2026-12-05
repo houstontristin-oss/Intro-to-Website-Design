@@ -1,2 +1,2 @@
 # Intro-to-Website-Design
-Rookie starts his journey in software development by taking Intro to Website Development.  FALL 2023 semester coursework display 
+Just a rookie computer scientist starts his journey in software development by taking Intro to Website Development.  FALL 2023 semester coursework display.  THIS IS THE START OF A MAN'S JOURNEY BATTLING THROUGH SCHOOL WORK AND TRYING TO HELP HIS MOTHER THROUGH HER TERMINAL CANCER DIAGNOSIS.  WHAT A JOURNEY, WHAT A STORY, THROUGH DIFFICULTIES AND STRIFE; HE ARISES STRONGER AND MORE CONFIDENT THAN EVER
