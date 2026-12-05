@@ -1,2 +1,2 @@
 # Intro-to-Website-Design
-Repo name is self-explanatory.  FALL 2023 semester coursework display 
+Rookie starts his journey in software development by taking Intro to Website Development.  FALL 2023 semester coursework display 
