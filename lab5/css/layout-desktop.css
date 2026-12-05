@@ -1,0 +1,267 @@
+.index-body {
+    display: grid;
+    grid-template-areas:
+      "important-image important-info"
+      "important-image2 important-info"
+      "public-files public-files"
+      "supporting-files supporting-files" ;
+    grid-template-columns: 1fr 1fr;
+    }
+
+    .index-files {
+      grid-area: public-files;  
+      width: 96%;
+    }
+
+    .I-dont {
+      grid-area: important-info;
+      width: auto;
+   }
+
+    .I-cant {
+      width: auto;
+      display: grid;
+    }
+
+    .calico {
+     display: grid;
+     justify-content: space-evenly;
+     width: auto;
+   }
+    .cali-list {
+     display: grid;
+     justify-content: space-between;
+    }
+
+    .index-image-container,
+    .index-image-container-two {
+      grid-area: important-image, important-image2;
+     justify-self: end;
+    }
+
+
+    body.form {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      grid-template-columns: 1fr;
+      gap: 20px;
+  }
+  .form-image-container {
+      grid-row: 1 / span 1;
+      grid-column: 1 / span 1;
+      width: 95%;
+  }
+  .form-files{
+      width: 95%;
+    }
+  .form-title {
+      grid-row: 2 / span 1;
+      grid-column: 1 / span 1;
+      width: 95%;
+      text-align: center; 
+      padding: 20px; 
+  }
+  .main-form {
+      grid-row: 2 / span 1;
+      grid-column: 1 / span 1;
+      width: 95%;
+      padding: 20px;
+  }
+  /* Style for form elements */
+  label {
+      display: block; /* Place labels above inputs */
+      margin-bottom: 10px; /* Add space between labels and inputs */
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  input[type="checkbox"],
+  input[type="radio"] {
+      width: 100%; /* Make text inputs and checkboxes full width */
+      padding: 10px; /* Add padding for spacing */
+      margin-bottom: 15px; /* Add space between inputs */
+  }
+  
+  /* Style for the form submit button */
+  input[type="submit"] {
+      width: 100%; /* Make the button full width */
+      padding: 15px; /* Add padding for spacing */
+      background-color: #3498db; /* Change the background color */
+      color: #fff; /* Change the text color */
+      border: none; /* Remove borders */
+      cursor: pointer; /* Add pointer cursor on hover */
+  }
+  
+  input[type="submit"]:hover {
+      background-color: #2980b9; /* Change the background color on hover */
+  }
+
+body.detail {
+    display: grid;
+    grid-template-rows: auto auto;
+    grid-template-columns: 1fr 1fr;
+    margin: 0;
+    gap: 20px;
+  }
+    .detail-image-container {
+      grid-row: 1 / span 1;
+      grid-column: 2 / span 3;
+    }
+    .detail-public-files {
+      grid-row: 1 / span 1;
+      grid-column: 1 / span 1;
+      width: auto;
+    }
+    .detail-info {
+      grid-row: 2 / span 1;
+      grid-column: 1 / span 1;
+      width: 150%;
+    }
+
+body.about { 
+    display: grid;
+    grid-template-rows: auto auto;
+    grid-template-columns: 1fr 1fr;
+    margin: 0;
+    gap: 20px;
+  }
+    .header {
+      grid-row: 1 / span 1;
+      grid-column: 2 / span 1; 
+      text-align: center;
+      width: auto;
+
+  }
+    .imgdiv {
+      grid-row: 1 / span 1;
+      grid-column: 1 / span 1; 
+      width: auto;
+
+  }
+    .about-files {
+      grid-row: 2 / span 1;
+      grid-column: 1 / span 1; 
+      text-align: center;
+      width: auto;
+
+  }
+    .important-info-container {
+      grid-row: 2 / span 1;
+      grid-row: 2 / span 1; 
+      font-size: 24px;
+      margin-bottom: 10px;
+      width: auto;
+      height: 100%;
+      justify-content: space-between;
+  }
+    .important-info-container ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      width: 100%
+    }
+    .important-info-container ul li {
+      margin-bottom: 10px;
+      width: 75%;
+    }
+    .section-title {
+      font-size: 24px;
+      margin-bottom: 10px;
+      text-align: center;
+  }
+  p {
+    justify-content: space-between;
+  }
+
+.sitemap-img {
+  display: grid;
+  justify-content: end;
+  width: auto;
+}
+li {
+  justify-content: space-between;
+}
+
+nav a:link {
+  background-color: #ffffff;
+  color: rgb(153, 0, 59);
+  text-decoration: none;
+  justify-content: space-around;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  justify-content: space-between;
+}
+
+nav a {
+  justify-content: space-between;
+}
+
+nav {
+  border: thin solid rgb(255, 234, 0);
+  background-color: rgba(255, 255, 255, 0.844);
+  text-align: left;
+  display: grid; /* Changed from flex to grid */
+  grid-template-columns: 1fr; /* Set your desired number of columns here */
+  gap: 10px; /* Adjust the gap as needed */
+  justify-content: space-between;
+}
+
+ol li:nth-child(odd) {
+  background-color: #e0eee2;
+}
+
+ol li:nth-child(even) {
+  background-color: #e7ccab;
+}
+
+table caption {
+  font-weight: bold;
+  font-size: 1.2em;
+  text-align: center;
+}
+
+table {
+  border: 2px solid #393e41;
+  border-collapse: collapse;
+  width: 80%;
+  margin: 0 auto;
+}
+
+table td, table th {
+  border: 1px solid #237c7d;
+  padding: 0.5em;
+}
+
+table th {
+  background-color: #d6b474;
+  color: #fff;
+}
+
+table tr:nth-child(odd) {
+  background-color: #bde1e5;
+}
+
+table tr:nth-child(even) {
+  background-color: #aa9aeb;
+}
+
+form p::first-line {
+  text-indent: 0;
+  
+}
+.index-footer {
+  float: right;
+}
+
+
+@media (max-width: 768px) {
+  .index-body {
+    grid-template-areas:
+      "important-info"
+      "important-image"
+      "public-files"
+      "supporting-files";
+    grid-template-columns: 1fr;
+  }
+}
