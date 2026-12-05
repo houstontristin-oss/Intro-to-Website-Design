@@ -1,0 +1,336 @@
+.index-body {
+    display: grid;
+    grid-template-areas:
+    "important-image important-image"
+    "important-info important-info"
+    "public-files public-files" ;
+    grid-template-rows: auto auto auto;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 auto;
+    float: left;
+    }
+
+    .index-files {
+      grid-area: public-files;  
+      margin-left: 12px;
+      width: 149%;
+    }
+
+    .I-dont {
+      grid-area: important-image;
+      margin-left: 12px;
+      width: auto;
+      height: 91.225%;
+   }
+
+    .I-cant {
+      grid-area: important-info;
+      margin-left: 10px;
+      width: 175%;
+      height: 160%
+    }
+    #rhino img {
+      width: 50%;
+      left: 0px;
+      right: 0px;
+    }
+    .calico {
+     justify-content: space-evenly;
+   }
+    .cali-list {
+     justify-content: space-between;
+    }
+    .index-footer {
+      grid-area: footer;
+      left: -100px
+    }
+    #sunset {
+      width: 400px;
+    }
+    #rhino-sad { 
+      width: 400px;
+    }
+    
+
+body.form {
+      box-sizing:border-box;
+      grid-auto-rows: minmax(300px, auto);
+      width: 100%;
+      float: left;
+      display: grid;
+      grid-template-rows: auto auto auto;
+      grid-template-columns: 1fr 1fr;
+      grid-template-areas:
+      "form-image form-title"
+      "form-files main-form"
+     
+      
+    }
+    .form-image-container {
+      grid-area: form-image;
+        width: 110%;
+    }
+    #intended {
+      width: 100%;
+      height: 50%;
+    }
+    .form-files{
+      grid-area: form-files;
+      width: 117%;  
+      }
+    .form-title {
+        grid-area: form-title;
+        text-align: center; 
+        padding: 20px; 
+        height: auto;
+        width: 290%;
+        float: right;
+        position: relative;
+        right: -104px;
+    }
+    .main-form {
+        grid-area: main-form;
+        padding: 20px;
+        width: 290%;
+        position: relative;
+        right: -104px;
+    }
+    form p::first-line {
+      text-indent: 0;
+      
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="checkbox"],
+    input[type="radio"] {
+        width: 100%; 
+        padding: 10px; 
+        margin-bottom: 15px; 
+    }
+    
+    input[type="submit"] {
+        width: 100%; 
+        padding: 15px; 
+        background-color: #3498db;
+        color: #fff; 
+        border: none; 
+        cursor: pointer; 
+    }
+    
+    input[type="submit"]:hover {
+        background-color: #2980b9; 
+    }
+
+
+
+
+    .detail {
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-areas:
+        "title title detail-img"
+        "nav info info"
+        "img2 img2 footer";
+      gap: 10px;
+    }
+    
+    .the-title {
+      grid-area: title;
+      width: 125px;
+      height: 50px;
+      margin-left: 15px;
+    }
+    
+    .detail-image-container {
+      width: 60%;
+      height: 75%;
+      margin-left: 100px;
+      float: right;
+    }
+    
+    .detail-image-container2 {
+      margin-left: 5px;
+      height: 280px;
+      width: 300px;
+    }
+    
+    .detail-image-container img {
+      grid-area: detail-img;
+      height: 350px;
+      width: 425px;
+    }
+    
+    .detail-image-container2 img {
+      grid-area: img2;
+      height: 250px;
+      width: 250px;
+    }
+    
+    .navbar {
+      height: 90px;
+      padding: 10px;
+      margin: 0;
+      justify-content: space-between;
+      grid-area: nav;
+    }
+    
+    .detail-info {
+      grid-area: info;
+      margin-left: 5px;
+      width: 120%;
+    }
+    
+    footer {
+      grid-area: footer;
+      float: right;
+    }
+
+.about { 
+        display: grid;
+        grid-template-rows: auto auto auto;
+        grid-template-columns: 1fr;
+        float: left;      
+      }
+        .header {
+          grid-row: 3 / span 1;
+          grid-column: 2 / span 1; 
+          text-align: center;
+          width: auto;
+          margin-left: 150px;
+
+      }
+        .imgdiv {
+          grid-row: 1 / span 1;
+          grid-column: 1 / span 1; 
+          width: auto;
+          margin-left: 150px;
+
+      }
+       .about-files {
+          grid-row: 2 / span 1;
+          grid-column: 1 / span 1; 
+          text-align: center;
+          width: auto;
+          margin-left: 150px;
+      }
+      .apublic-files ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        justify-content: space-between;
+
+      }
+      .apublic-files li {
+        float: left;
+        justify-content: space-between;
+
+      }
+      .apublic-files li a {
+        display: block;
+        background-color: #333;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        justify-content: space-between;
+      }
+        .important-info-container {
+          grid-row: 2 / span 1;
+          grid-row: 2 / span 1; 
+          font-size: 24px;
+          width: auto;
+          height: 800px;
+          justify-content: space-between;
+          margin-left: 150px;
+
+      }
+        .important-info-container ul {
+          list-style-type: disc;
+          padding-left: 20px;
+          width: 100%
+        }
+        .important-info-container ul li {
+          margin-bottom: 10px;
+          width: 75%;
+        }
+      .section-title {
+        margin-left: -150px;
+
+        font-size: 24px;
+        margin-bottom: 1px;
+        text-align: center;
+    }
+
+
+
+
+  .sitemap-body {
+        float: left;
+        width: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+        grid-template-areas:
+            "header header"
+            "lab-layout sitemap-img-div"
+            "lab-layout sitemap-goals"
+            "sitemap-foot sitemap-foot";
+        gap: 20px;
+      }
+
+      .sitemap-header {
+        grid-area: header;
+        margin: 0.5%;
+        width: 138.5%;
+        height: 200px;
+      }
+
+      .lab-layout {
+        grid-area: lab-layout;
+        width: 100%;
+        margin-top: -1250px;
+        margin-left: 5px;
+        gap: 10px;
+        margin-right: 100px;
+      }
+
+      .public-files {
+        grid-area: public-files;
+      }
+
+      .supporting-files {
+        grid-area: supporting-files;
+      }
+
+      .sitemap-img-div {
+        grid-area: sitemap-img-div;
+        height: 75%;
+        width: 125%;
+        margin-top: -1250px;
+        margin-left: 200px;
+        height: 80%;
+        
+      }
+      #UVM {
+        height: 75%;
+        width: 75%;
+      }
+      #Tristin {
+        width: 90%;
+        height: 80%;
+      }
+
+      .site-goals {
+        grid-area: sitemap-goals;
+        margin-top: -1150px;
+        margin-left: 200px;
+        width: 134%;
+      }
+
+      .sitemap-foot {
+        grid-area: sitemap-foot;
+        float: right;
+        height: 50px;
+        margin: 1%;
+      }

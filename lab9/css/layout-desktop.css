@@ -1,0 +1,276 @@
+.form {
+  gap: 15px;
+} 
+    .form .the-title {
+      text-align: center;
+    }
+    .form .navbar {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+    .form .navbar a {
+      float: left;
+      text-align: center;
+      padding: 16px 83.5px;
+      text-decoration: none;
+      margin-top: 15px;
+      margin-bottom: 15px;
+    }
+    .form-image-container {
+      height: 75%;
+    }
+    .form fieldset p {
+      padding: 8px;
+    }
+    #orderState {
+      padding: 8px;
+      margin-bottom: 5px;
+    }
+    #labelState {
+      padding: 15px;
+    }
+    #intended {
+      width: 100%;
+      height: 25%;
+    }
+    .form-submit-button {
+      background: #111227;
+      color: #82a0b9;
+      border: 1px solid #272652;
+      border-radius: 20px;
+      box-shadow: none;
+      text-shadow: none;
+      font-size: 20px
+      }
+      .form-submit-button:hover {
+      background: #82a0b9;
+      color: #d7fff7;
+      border: 1px solid #000;
+      border-radius: 20px;
+      box-shadow: 10px 10px 10px #272652;
+      text-shadow: none;
+      }
+
+
+
+.about {
+  gap: 10px;
+}
+  .about .navbar {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    margin-top: 25px;
+  }
+  .about .navbar a {
+    float: left;
+    text-align: center;
+    padding: 14px 31px;
+    text-decoration: none;
+  }
+  .imgdiv {
+    width: 58%;
+    height: 40%;
+    margin-bottom: 150px;
+    margin-top: 50px;
+  }
+  .imgdiv img {
+    width: 760px;
+    height: 545px;
+    margin-top: 50px;
+  }
+  .rhino-facts {
+    width: 650px;
+    height: 600px;
+    margin-bottom: 150px;
+  }
+  .about .the-title {
+    height: 500px;
+    width: 28%;
+    float: right;
+    margin-left: 16px;
+    text-align: right;
+    margin-top: 0px;
+  }
+  .header h1,
+  .header h2 {
+    text-align: center;
+    font-size: 24px;
+  }
+  .important-info-container h3{
+    text-indent: 25px;
+  }
+  .important-info-container li {
+    height: 50px;
+    padding: 15px;
+  }
+  .about .the-title h1, 
+  .about .the-title h2 {
+    margin-top: 50px;
+  }
+
+
+
+
+
+
+.index {
+  gap: 10px;
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas: 
+  "title nav-bar"
+  "info goal"
+  "sunset sunset";
+}
+  .I-dont {
+   width: 100px; 
+   position: relative; bottom: 975px;
+   margin-right: 40px;
+   grid-area: sunset;
+  }
+  #sunset {
+    width: 1300px;
+    height: 500px;
+    margin-right: 20px;
+  }
+  .my-goal {
+    grid-area: goal;
+    width: 500px;
+    height: 400px;
+    position: relative; left: 840px;
+    position: relative; bottom: 505px;
+    text-overflow: 0;
+    font-size: 16px;
+  }
+  .my-goal p {
+    line-height: 1.4;
+  }
+  .index .navbar a {
+    height: 46px;
+  }
+  .index .navbar {
+    width: 700px;
+    height: 400px;
+    margin-top: 25px;
+    grid-area: nav-bar;
+    position: relative; right: 50px;
+  }
+  .index .the-title {
+    height: 300px;
+    width: 500px;
+    margin-top: 25px;
+    margin-left: 40px;
+    grid-area: title;
+    text-align: center;
+  }
+  .index footer {
+    position: relative; left: 275px;
+    position: relative; top: 625px;
+  }
+  .I-cant td {
+    font-weight: bold;
+    font-size: 18px;
+  }
+  .I-cant {
+    position: relative; bottom: 1035px;
+    width: 695px;
+    grid-area: info;
+    margin-left: 40px;
+}
+
+
+
+
+
+.detail {
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "title detail-img nav"
+    "info info info"
+    "img2 img2 footer";
+  gap: 10px;
+}
+
+  .detail .the-title {
+    font-size: 16px;
+    grid-area: title;
+    width: 400px;
+    height: 325px;
+    margin-left: 25px;
+    margin-top: 25px;
+    text-indent: 0px;
+    text-align: center;
+  }
+  .detail-image-container {
+    width: 88%;
+    height: 380px;
+    position: relative; right: 30px;
+    margin-top: 25px;
+  }
+
+  .detail-image-container img {
+    grid-area: detail-img;
+    height: 380px;
+    width: 450px;
+    position: relative; bottom: 15px;
+  }
+
+  .detail-image2 img {
+    grid-area: img2;
+    height: 244px;
+    width: 244px;
+    position: relative; top: 25px;
+    margin-left: 100px;
+  }
+
+  .detail .navbar {
+    width: 250px;
+    height: 500px;
+    grid-area: nav;
+    margin-top: 25px;
+    margin-right: 50px;
+  }
+  .detail .navbar a {
+    height: 50px;
+  }
+  .navbar a {
+    display: block; 
+    padding: 12px;
+    text-decoration: none;
+    position: relative; left: 0px;
+    position: relative; bottom: 0px;
+  }
+
+  .detail-info {
+    grid-area: info;
+    width: 208%;
+    height: 500px;
+    position: relative; right: 475px;
+    position: relative; bottom: 20px;
+  }
+  .detail-info h2,
+  .detail-info h3 {
+    text-align: right;
+  }
+  .detail-info h3 {
+    font-size: 28;
+    position: relative; top: 138px;
+    position: relative; right: 164px;
+  }
+  .detail-info p {
+    text-align: right;
+    text-indent: 275px;
+  }
+  .detail-info li {
+    position: relative; top: 150px;
+  }
+
+
+  .detail footer {
+    grid-area: footer;
+}

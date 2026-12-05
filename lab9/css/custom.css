@@ -1,0 +1,134 @@
+:root {
+  --main-bg-color: rgba(246, 247, 235, 1);
+  --accent-color: rgb(235, 56, 86);
+  --text-bg-color: rgba(255, 255, 255, 0.8);
+}
+
+.about,
+.detail,
+.form,
+.sitemap,
+.index,
+.array  {
+  background-color: #9dbebb;
+  font-family: "Dyslexie", "Courier New", monospace;
+}
+
+div {
+  border-style: ridge;
+  border: 1vw solid #475768;
+  padding: 0.75em;
+}
+
+ol li:nth-child(odd) {
+  background-color: #77aca2;
+}
+
+ol li:nth-child(even) {
+  background-color: #f4e9cd;
+}
+
+#sunset,
+#rhino-sad,
+.detail-image-container,
+.form-image-container,
+.sitemap-img-div,
+.imgdiv,
+.my-goal {
+  border-style: ridge;
+  border-color: #f4e9cd;
+  border-width: 1.25em;
+  padding: 1em;
+}
+
+.calico
+ {
+  border-style: ridge;
+  border-color: #475768;
+  border-width: 1.25em;
+  padding: 1em;
+}
+
+span,
+span h2 {
+  color: #000000;
+  padding-left: 0.3125em;
+  padding-right: 0.3125em;
+  text-decoration: underline 0.2em solid rgb(139,33,44);
+}
+
+.files {
+  border-width: 1.25em;
+}
+
+ol {
+  list-style-type: upper-roman;
+  font-weight: bold; 
+}
+
+h1 {
+  text-transform: uppercase;
+}
+
+cite {
+  font-size: 0.75em;
+}
+
+.rounded-image {
+  border-radius: 1em;
+}
+
+.rounded-figure {
+  border-radius: 1em;
+}
+figcaption {
+  text-align: center;
+}
+
+
+.navbar a {
+  background-color:rgba(119,172,162);
+  color: black;
+  text-decoration: none;
+}
+.navbar a.active {
+  background-color: #f4e9cd; 
+  color: white;
+}
+nav a:hover {
+background-color: #ccc; 
+text-decoration: underline;
+}
+
+table caption {
+font-weight: bold;
+font-size: 1.2em;
+}
+
+table ,
+.sitemap-header{
+border: 2px solid #062130;
+border-collapse: collapse;
+}
+
+table td, table th {
+border: 1px solid #468189;
+padding: 0.5em;
+}
+
+table th {
+background-color: #468189;
+color: #fff;
+}
+
+table tr:nth-child(odd) {
+background-color: #77aca2;
+}
+
+table tr:nth-child(even) {
+background-color: #9dbebb;
+}
+
+p {
+  font-weight: bold; 
+}
