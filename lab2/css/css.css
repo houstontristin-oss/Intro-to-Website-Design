@@ -1,0 +1,10 @@
+image-container { 
+    position: relative; 
+    height: 300px; /* set a fixed height for the container */ 
+  } 
+   
+  .image-container img { 
+    position: absolute; 
+    top: 50px; /* adjust the top property to move the image up or down */ 
+  } 
+  
