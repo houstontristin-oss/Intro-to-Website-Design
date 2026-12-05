@@ -1,0 +1,117 @@
+:root {
+  --main-bg-color: rgba(246, 247, 235, 1);
+  --accent-color: rgb(235, 56, 86);
+  --text-bg-color: rgba(255, 255, 255, 0.8);
+}
+body {
+  max-width: 80ch;
+  margin: auto;
+}
+.about-body,
+.detail-body,
+.form-body,
+.sitemap-body,
+.index-body  {
+  margin: 0 auto;
+  background-color: #f6f7eb;
+  font-family: "Algeria", "Courier New", monospace;
+}
+
+header,
+h2,
+h3 {
+  margin-left: 1em;
+}
+
+div {
+  border-style: ridge;
+  border: 1vw solid #475768;
+  padding: 0.75em;
+}
+
+ol li:nth-child(odd) {
+  background-color: #a8c0ac;
+}
+
+ol li:nth-child(even) {
+  background-color: #e7ccab;
+}
+
+#sunset,
+#rhino-sad,
+.detail-image-container,
+.form-image-container,
+.sitemap-img-div,
+.imgdiv {
+  border-style: ridge;
+  border-color: rgb(237, 192, 56);
+  border-width: 1.25em;
+  padding: 1em;
+}
+
+.calico {
+  border-style: ridge;
+  border-color: rgb(237, 192, 56);
+  border-width: 1em;
+}
+
+span {
+  color: rgb(235, 56, 86);
+  padding-left: 0.3125em;
+  padding-right: 0.3125em;
+  border-top: 0.125em solid black;
+  border-bottom: 0.25em solid gray;
+}
+
+img {
+  margin: auto;
+}
+
+.files {
+  border-width: 1.25em;
+  margin: 0.625em;
+  text-align: center;
+}
+
+ol {
+  list-style-type: lower-greek;
+}
+
+.sitemap-figure {
+  text-align: center;
+}
+
+a:hover {
+  color: rgb(235, 56, 86);
+  text-decoration: underline;
+}
+
+h1 {
+  text-transform: uppercase;
+}
+
+p::first-line {
+  text-indent: 1em;
+}
+
+p {
+  text-align: left;
+  padding: 1.25em;
+}
+
+cite {
+  font-size: 0.75em;
+}
+
+.rounded-image {
+  border-radius: 1em;
+}
+
+.rounded-figure {
+  border-radius: 1em;
+}
+
+figcaption {
+  text-align: center;
+}
+
