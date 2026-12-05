@@ -1,0 +1,40 @@
+.tablet-container {
+    width: 80%;
+}
+
+.tablet-header {
+    text-align: center;
+    font-size: 24px;
+}
+
+.tablet-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.tablet-content {
+    border: 1px solid #ccc;
+    padding: 20px;
+    text-align: center;
+}
+
+.tablet-sidebar {
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+@media (max-width: 810px) {
+    .index-body,
+    .sitemap-body,
+    .about,
+    .detail,
+    .form {
+      grid-template-areas:
+        "important-info"
+        "important-image"
+        "public-files"
+        "supporting-files";
+      grid-template-columns: 1fr;
+    }
+}
