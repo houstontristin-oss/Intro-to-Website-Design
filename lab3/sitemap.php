@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <meta charset="utf-8">
+    <title>Tristin's CS 1080 Site Map</title>
+    <meta name="author" content="Tristin Houston">
+    <meta name="description" content="I hope for this portfolio to display my progress throughout my Web Design journey">
+    <link rel="stylesheet" href="css/custom.css?version=?php print time(); ?>" type="text/css">
+    <style>
+        figure {
+            float: right;
+            text-align: center;
+            width: 20%;
+        }
+
+        div {
+            border: 5px solid #FFA333;
+            padding: 10px;
+            width: 750px;
+        }
+        
+        img {
+            float: right;
+            clear: both;
+            margin: 10px 10px 10px 10px;
+        }
+
+        img { 
+            max-width: 100%;
+        }
+
+    </style>
+</head>
+
+<body>
+    
+    <figure>
+        <img alt="Tristin Houston" src="images/tristin-houston.jpg">
+        <figcaption>This is a picture of me a couple weeks before classes started (est. Aug 5th, 2023).</figcaption>
+    </figure>
+    
+    
+    <figure>
+        <img alt="UVM" src="images/firstday.gif">
+        <figcaption><span>Walking to the L/L building for my first day on campus.</span></figcaption>
+    </figure>
+    <div>
+    <section class="lab-layout">
+        <h2 class="header">Lab Three - Creating a website.</h2>
+    </section>
+        <section class="public-files">
+            <h3>Public Files</h3>
+    <nav>
+            <p><a href="about.php">About</a></p>
+            <p><a href="detail.php">Rhinoceros</a></p>
+            <p><a href="form.php">Form</a></p>
+    </section>
+            <section class="supporting-files">
+        <h3>Supporting files</h3>
+        <p><a href="css/css.css">css style sheet</a></p>
+        <p><a href="images/wireframe.jpg">wireframe</a></p>
+    </nav>
+    </section>
+    </div>
+ <div>
+    <h1>CS -<em>1080</em> Fall 2023</h1>
+    <h2>Tristin Houston - Site map</h2>
+    <p><a href="ADMIN/code-viewer.php">Admin Page</p>
+    </div>
+
+
+   
+    
+    <div>
+            <h3><strong>Goal of this site</strong></h3>
+
+            <ol style="list-style-type:lower-greek">
+
+             <li>Raise awareness to the gross mistreatment of an important speicies of animal by humans</li>
+    </ol>
+                <ol>
+            <li> Provide people with information on the topic of endangerment and rhinos as a species </li>
+    </ol>
+    <ol>
+            <li>Let viewers know how they can support the cause</li>
+
+            <li><em>https://www.savetherhino.org/<em></li>
+    </ol>
+
+    
+    
+    </div>
+    
+    
+
+</body>
+
+<div class="footer">
+<a target="_blank"
+   href="//thousto2.w3.uvm.edu/cs1080/sitemap.php">
+http://thousto2.w3.uvm.edu/cs1080/sitemap.php
+</a>
+    </div> 
+</html>
